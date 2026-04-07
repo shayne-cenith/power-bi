@@ -1,0 +1,727 @@
+milestone_id,project_id,milestone_name,planned_date,actual_date,status
+MS-0001,PRJ-001,Requirements Review,2023-09-08,2023-09-15,Complete
+MS-0002,PRJ-001,Design Complete,2023-11-02,2023-11-10,Complete
+MS-0003,PRJ-001,Integration Test,2024-01-05,2024-01-18,Complete
+MS-0004,PRJ-001,UAT,2024-02-28,2024-03-12,Complete
+MS-0005,PRJ-001,Go-Live,2024-04-10,2024-04-22,Complete
+MS-0006,PRJ-002,Design Complete,2023-05-18,2023-05-25,Complete
+MS-0007,PRJ-002,Dev Sprint 1,2023-07-14,2023-07-28,Complete
+MS-0008,PRJ-002,Dev Sprint 2,2023-09-08,2023-09-22,Complete
+MS-0009,PRJ-002,Security Review,2023-11-02,2023-11-20,Complete
+MS-0010,PRJ-002,ATO Submission,2023-12-18,,Overdue
+MS-0011,PRJ-003,Requirements Review,2024-01-12,2024-01-18,Complete
+MS-0012,PRJ-003,Design Complete,2024-03-20,2024-04-02,Complete
+MS-0013,PRJ-003,Dev Sprint 1,2024-05-25,,Pending
+MS-0014,PRJ-003,Integration Test,2024-08-01,,Pending
+MS-0015,PRJ-003,Go-Live,2024-08-15,,Pending
+MS-0016,PRJ-004,Requirements Review,2023-02-08,2023-02-12,Complete
+MS-0017,PRJ-004,Design Complete,2023-03-10,2023-03-18,Complete
+MS-0018,PRJ-004,Dev Sprint 1,2023-04-08,2023-04-15,Complete
+MS-0019,PRJ-004,UAT,2023-05-08,2023-05-12,Complete
+MS-0020,PRJ-004,Security Review,2023-06-05,2023-06-10,Complete
+MS-0021,PRJ-004,Go-Live,2023-06-20,2023-06-28,Complete
+MS-0022,PRJ-005,Design Complete,2023-11-15,,On Hold
+MS-0023,PRJ-005,Dev Sprint 1,2024-01-10,,On Hold
+MS-0024,PRJ-005,Integration Test,2024-03-08,,On Hold
+MS-0025,PRJ-005,Go-Live,2024-05-12,,On Hold
+MS-0026,PRJ-006,Requirements Review,2023-08-02,2023-08-10,Complete
+MS-0027,PRJ-006,Design Complete,2023-10-05,2023-10-18,Complete
+MS-0028,PRJ-006,Dev Sprint 1,2023-12-08,2023-12-22,Complete
+MS-0029,PRJ-006,Dev Sprint 2,2024-02-01,2024-02-20,Complete
+MS-0030,PRJ-006,Security Review,2024-03-28,,Overdue
+MS-0031,PRJ-007,Requirements Review,2023-04-02,2023-04-08,Complete
+MS-0032,PRJ-007,Design Complete,2023-05-22,2023-05-30,Complete
+MS-0033,PRJ-007,Dev Sprint 1,2023-07-10,2023-07-22,Complete
+MS-0034,PRJ-007,UAT,2023-08-28,2023-09-05,Complete
+MS-0035,PRJ-007,Go-Live,2023-10-30,2023-11-08,Complete
+MS-0036,PRJ-008,Design Complete,2024-02-15,2024-02-28,Complete
+MS-0037,PRJ-008,Dev Sprint 1,2024-04-12,2024-04-25,Complete
+MS-0038,PRJ-008,Integration Test,2024-06-08,,Pending
+MS-0039,PRJ-008,ATO Submission,2024-07-25,,Pending
+MS-0040,PRJ-008,Go-Live,2024-09-05,,Pending
+MS-0041,PRJ-009,Requirements Review,2023-05-25,2023-06-02,Complete
+MS-0042,PRJ-009,Design Complete,2023-07-12,2023-07-28,Complete
+MS-0043,PRJ-009,Dev Sprint 1,2023-08-28,2023-09-15,Complete
+MS-0044,PRJ-009,UAT,2023-10-15,2023-11-02,Complete
+MS-0045,PRJ-009,Security Review,2023-12-01,,Overdue
+MS-0046,PRJ-009,Go-Live,2024-01-15,,Overdue
+MS-0047,PRJ-010,Design Complete,2023-10-20,,On Hold
+MS-0048,PRJ-010,Dev Sprint 1,2023-12-15,,On Hold
+MS-0049,PRJ-010,Integration Test,2024-02-10,2024-02-18,Complete
+MS-0050,PRJ-010,Go-Live,2024-06-10,,On Hold
+MS-0051,PRJ-011,Requirements Review,2023-07-28,2023-08-02,Complete
+MS-0052,PRJ-011,Design Complete,2023-09-25,2023-10-05,Complete
+MS-0053,PRJ-011,Dev Sprint 1,2023-11-22,2023-12-08,Complete
+MS-0054,PRJ-011,UAT,2024-01-18,2024-01-28,Complete
+MS-0055,PRJ-011,Go-Live,2024-02-18,2024-02-25,Complete
+MS-0056,PRJ-012,Requirements Review,2023-12-10,2023-12-18,Complete
+MS-0057,PRJ-012,Design Complete,2024-02-08,2024-02-22,Complete
+MS-0058,PRJ-012,Dev Sprint 1,2024-04-05,2024-04-20,Complete
+MS-0059,PRJ-012,Security Review,2024-06-02,,Pending
+MS-0060,PRJ-012,Go-Live,2024-07-22,,Pending
+MS-0061,PRJ-013,Design Complete,2023-03-28,2023-04-05,Complete
+MS-0062,PRJ-013,Dev Sprint 1,2023-05-25,2023-06-08,Complete
+MS-0063,PRJ-013,Dev Sprint 2,2023-07-22,2023-08-10,Complete
+MS-0064,PRJ-013,UAT,2023-09-14,,Overdue
+MS-0065,PRJ-014,Requirements Review,2023-08-28,2023-09-02,Complete
+MS-0066,PRJ-014,Design Complete,2023-10-25,2023-11-05,Complete
+MS-0067,PRJ-014,Dev Sprint 1,2023-12-22,2024-01-08,Complete
+MS-0068,PRJ-014,Integration Test,2024-02-18,2024-02-28,Complete
+MS-0069,PRJ-014,Security Review,2024-04-25,2024-04-20,Complete
+MS-0070,PRJ-015,Requirements Review,2024-01-12,2024-01-22,Complete
+MS-0071,PRJ-015,Design Complete,2024-03-10,2024-03-25,Complete
+MS-0072,PRJ-015,Dev Sprint 1,2024-05-08,,Pending
+MS-0073,PRJ-015,UAT,2024-07-05,,Pending
+MS-0074,PRJ-015,Go-Live,2024-08-30,,Pending
+MS-0075,PRJ-016,Design Complete,2023-04-28,,On Hold
+MS-0076,PRJ-016,Dev Sprint 1,2023-06-22,,On Hold
+MS-0077,PRJ-016,Go-Live,2023-08-20,,On Hold
+MS-0078,PRJ-017,Requirements Review,2023-10-28,2023-11-05,Complete
+MS-0079,PRJ-017,Design Complete,2023-12-25,2024-01-08,Complete
+MS-0080,PRJ-017,Dev Sprint 1,2024-02-20,2024-03-05,Complete
+MS-0081,PRJ-017,Integration Test,2024-04-18,,Pending
+MS-0082,PRJ-017,Go-Live,2024-06-15,,Pending
+MS-0083,PRJ-018,Requirements Review,2023-04-08,2023-04-15,Complete
+MS-0084,PRJ-018,Design Complete,2023-05-28,2023-06-05,Complete
+MS-0085,PRJ-018,Dev Sprint 1,2023-07-18,2023-07-30,Complete
+MS-0086,PRJ-018,UAT,2023-09-05,2023-09-18,Complete
+MS-0087,PRJ-018,Security Review,2023-10-25,,Complete
+MS-0088,PRJ-018,Go-Live,2023-11-08,2023-11-20,Complete
+MS-0089,PRJ-019,Design Complete,2023-08-12,2023-08-22,Complete
+MS-0090,PRJ-019,Dev Sprint 1,2023-10-10,2023-10-25,Complete
+MS-0091,PRJ-019,Dev Sprint 2,2023-12-05,2023-12-22,Complete
+MS-0092,PRJ-019,Integration Test,2024-01-28,,Pending
+MS-0093,PRJ-019,Go-Live,2024-03-10,,Pending
+MS-0094,PRJ-020,Requirements Review,2024-02-01,2024-02-10,Complete
+MS-0095,PRJ-020,Design Complete,2024-03-28,,Pending
+MS-0096,PRJ-020,Dev Sprint 1,2024-05-25,,Pending
+MS-0097,PRJ-020,UAT,2024-07-22,,Pending
+MS-0098,PRJ-020,Security Review,2024-09-18,,Pending
+MS-0099,PRJ-021,Requirements Review,2023-06-12,2023-06-18,Complete
+MS-0100,PRJ-021,Design Complete,2023-08-08,2023-08-20,Complete
+MS-0101,PRJ-021,Dev Sprint 1,2023-10-05,2023-10-22,Complete
+MS-0102,PRJ-021,UAT,2023-12-01,2023-12-15,Complete
+MS-0103,PRJ-021,Go-Live,2024-01-05,2024-01-15,Complete
+MS-0104,PRJ-022,Design Complete,2023-10-08,2023-10-18,Complete
+MS-0105,PRJ-022,Dev Sprint 1,2023-12-05,2023-12-20,Complete
+MS-0106,PRJ-022,Integration Test,2024-02-02,2024-02-18,Complete
+MS-0107,PRJ-022,Security Review,2024-04-01,,Pending
+MS-0108,PRJ-022,Go-Live,2024-05-28,,Pending
+MS-0109,PRJ-023,Design Complete,2023-02-28,,On Hold
+MS-0110,PRJ-023,Dev Sprint 1,2023-04-25,,On Hold
+MS-0111,PRJ-023,Integration Test,2023-06-20,,On Hold
+MS-0112,PRJ-023,Go-Live,2023-07-15,,On Hold
+MS-0113,PRJ-024,Requirements Review,2023-12-22,2024-01-05,Complete
+MS-0114,PRJ-024,Design Complete,2024-02-18,2024-03-02,Complete
+MS-0115,PRJ-024,Dev Sprint 1,2024-04-15,2024-04-30,Complete
+MS-0116,PRJ-024,UAT,2024-06-10,,Pending
+MS-0117,PRJ-024,Go-Live,2024-07-12,,Pending
+MS-0118,PRJ-025,Requirements Review,2023-05-12,2023-05-18,Complete
+MS-0119,PRJ-025,Design Complete,2023-07-08,2023-07-18,Complete
+MS-0120,PRJ-025,Dev Sprint 1,2023-09-02,2023-09-15,Complete
+MS-0121,PRJ-025,UAT,2023-10-28,2023-11-08,Complete
+MS-0122,PRJ-025,Go-Live,2023-12-02,2023-12-10,Complete
+MS-0123,PRJ-026,Design Complete,2023-09-18,2023-09-28,Complete
+MS-0124,PRJ-026,Dev Sprint 1,2023-11-15,2023-12-01,Complete
+MS-0125,PRJ-026,Integration Test,2024-01-12,2024-01-28,Complete
+MS-0126,PRJ-026,Security Review,2024-03-08,,Pending
+MS-0127,PRJ-026,Go-Live,2024-04-18,,Pending
+MS-0128,PRJ-027,Requirements Review,2024-01-25,2024-02-05,Complete
+MS-0129,PRJ-027,Design Complete,2024-03-22,,Pending
+MS-0130,PRJ-027,Dev Sprint 1,2024-05-18,,Pending
+MS-0131,PRJ-027,UAT,2024-07-15,,Pending
+MS-0132,PRJ-027,Go-Live,2024-08-25,,Pending
+MS-0133,PRJ-028,Design Complete,2023-04-02,2023-04-10,Complete
+MS-0134,PRJ-028,Dev Sprint 1,2023-05-25,2023-06-05,Complete
+MS-0135,PRJ-028,Dev Sprint 2,2023-07-18,2023-07-30,Complete
+MS-0136,PRJ-028,UAT,2023-09-08,2023-09-18,Complete
+MS-0137,PRJ-028,Go-Live,2023-10-22,2023-11-02,Complete
+MS-0138,PRJ-029,Design Complete,2023-08-28,,On Hold
+MS-0139,PRJ-029,Dev Sprint 1,2023-10-25,,On Hold
+MS-0140,PRJ-029,Integration Test,2023-12-22,,On Hold
+MS-0141,PRJ-029,Security Review,2024-02-18,,On Hold
+MS-0142,PRJ-029,Go-Live,2024-03-25,,On Hold
+MS-0143,PRJ-030,Requirements Review,2023-11-12,2023-11-20,Complete
+MS-0144,PRJ-030,Design Complete,2024-01-08,2024-01-22,Complete
+MS-0145,PRJ-030,Dev Sprint 1,2024-03-05,2024-03-20,Complete
+MS-0146,PRJ-030,UAT,2024-05-02,,Pending
+MS-0147,PRJ-030,Go-Live,2024-06-05,,Pending
+MS-0148,PRJ-031,Design Complete,2023-06-01,2023-06-10,Complete
+MS-0149,PRJ-031,Dev Sprint 1,2023-07-28,2023-08-12,Complete
+MS-0150,PRJ-031,Dev Sprint 2,2023-09-25,2023-10-10,Complete
+MS-0151,PRJ-031,Integration Test,2023-11-22,2023-12-08,Complete
+MS-0152,PRJ-031,Go-Live,2024-01-18,,Overdue
+MS-0153,PRJ-032,Requirements Review,2023-10-18,2023-10-25,Complete
+MS-0154,PRJ-032,Design Complete,2023-12-15,2023-12-28,Complete
+MS-0155,PRJ-032,Dev Sprint 1,2024-02-10,2024-02-25,Complete
+MS-0156,PRJ-032,Security Review,2024-04-08,2024-04-22,Complete
+MS-0157,PRJ-032,Go-Live,2024-05-10,2024-05-25,Complete
+MS-0158,PRJ-033,Design Complete,2024-02-12,2024-02-25,Complete
+MS-0159,PRJ-033,Dev Sprint 1,2024-04-10,,Pending
+MS-0160,PRJ-033,Integration Test,2024-06-08,,Pending
+MS-0161,PRJ-033,UAT,2024-07-28,,Pending
+MS-0162,PRJ-033,Go-Live,2024-09-02,,Pending
+MS-0163,PRJ-034,Requirements Review,2023-03-22,2023-03-28,Complete
+MS-0164,PRJ-034,Design Complete,2023-05-18,2023-06-02,Complete
+MS-0165,PRJ-034,Dev Sprint 1,2023-07-12,2023-07-28,Complete
+MS-0166,PRJ-034,UAT,2023-09-10,,Overdue
+MS-0167,PRJ-035,Design Complete,2023-07-10,,On Hold
+MS-0168,PRJ-035,Dev Sprint 1,2023-09-05,,On Hold
+MS-0169,PRJ-035,Integration Test,2023-11-01,,On Hold
+MS-0170,PRJ-035,Security Review,2023-12-28,,On Hold
+MS-0171,PRJ-035,Go-Live,2024-02-05,,On Hold
+MS-0172,PRJ-036,Requirements Review,2023-12-01,2023-12-08,Complete
+MS-0173,PRJ-036,Design Complete,2024-02-01,2024-02-12,Complete
+MS-0174,PRJ-036,Dev Sprint 1,2024-04-02,2024-04-15,Complete
+MS-0175,PRJ-036,UAT,2024-06-01,2024-06-12,Complete
+MS-0176,PRJ-036,Go-Live,2024-07-18,2024-07-10,Complete
+MS-0177,PRJ-037,Design Complete,2023-05-12,2023-05-22,Complete
+MS-0178,PRJ-037,Dev Sprint 1,2023-07-08,2023-07-22,Complete
+MS-0179,PRJ-037,Dev Sprint 2,2023-09-02,2023-09-18,Complete
+MS-0180,PRJ-037,Integration Test,2023-10-28,,Overdue
+MS-0181,PRJ-037,Go-Live,2023-11-28,,Overdue
+MS-0182,PRJ-038,Requirements Review,2023-09-05,2023-09-12,Complete
+MS-0183,PRJ-038,Design Complete,2023-11-01,2023-11-15,Complete
+MS-0184,PRJ-038,Dev Sprint 1,2023-12-28,2024-01-12,Complete
+MS-0185,PRJ-038,Security Review,2024-02-25,,Pending
+MS-0186,PRJ-038,Go-Live,2024-04-02,,Pending
+MS-0187,PRJ-039,Requirements Review,2024-01-15,2024-01-22,Complete
+MS-0188,PRJ-039,Design Complete,2024-03-12,2024-03-25,Complete
+MS-0189,PRJ-039,Dev Sprint 1,2024-05-08,2024-05-22,Complete
+MS-0190,PRJ-039,UAT,2024-07-02,2024-07-15,Complete
+MS-0191,PRJ-039,Go-Live,2024-08-18,2024-08-28,Complete
+MS-0192,PRJ-040,Design Complete,2023-04-28,2023-05-08,Complete
+MS-0193,PRJ-040,Dev Sprint 1,2023-06-25,2023-07-10,Complete
+MS-0194,PRJ-040,Dev Sprint 2,2023-08-20,2023-09-05,Complete
+MS-0195,PRJ-040,UAT,2023-10-15,,Overdue
+MS-0196,PRJ-041,Requirements Review,2023-08-18,2023-08-25,Complete
+MS-0197,PRJ-041,Design Complete,2023-10-15,2023-10-28,Complete
+MS-0198,PRJ-041,Dev Sprint 1,2023-12-12,2023-12-28,Complete
+MS-0199,PRJ-041,Integration Test,2024-02-08,,Pending
+MS-0200,PRJ-041,Go-Live,2024-03-12,,Pending
+MS-0201,PRJ-042,Design Complete,2023-11-22,,On Hold
+MS-0202,PRJ-042,Dev Sprint 1,2024-01-18,,On Hold
+MS-0203,PRJ-042,Integration Test,2024-03-15,,On Hold
+MS-0204,PRJ-042,Security Review,2024-05-10,2024-05-18,Complete
+MS-0205,PRJ-042,Go-Live,2024-06-20,,On Hold
+MS-0206,PRJ-043,Requirements Review,2023-03-05,2023-03-10,Complete
+MS-0207,PRJ-043,Design Complete,2023-04-22,2023-04-28,Complete
+MS-0208,PRJ-043,Dev Sprint 1,2023-06-10,2023-06-22,Complete
+MS-0209,PRJ-043,UAT,2023-07-28,2023-08-05,Complete
+MS-0210,PRJ-043,Go-Live,2023-08-02,2023-08-15,Complete
+MS-0211,PRJ-044,Design Complete,2023-07-25,2023-08-05,Complete
+MS-0212,PRJ-044,Dev Sprint 1,2023-09-22,2023-10-08,Complete
+MS-0213,PRJ-044,Integration Test,2023-11-18,2023-12-05,Complete
+MS-0214,PRJ-044,Security Review,2024-01-15,,Pending
+MS-0215,PRJ-044,Go-Live,2024-02-22,,Pending
+MS-0216,PRJ-045,Requirements Review,2023-12-08,2023-12-18,Complete
+MS-0217,PRJ-045,Design Complete,2024-02-05,2024-02-18,Complete
+MS-0218,PRJ-045,Dev Sprint 1,2024-04-02,2024-04-18,Complete
+MS-0219,PRJ-045,UAT,2024-05-28,,Pending
+MS-0220,PRJ-045,Go-Live,2024-07-08,,Pending
+MS-0221,PRJ-046,Requirements Review,2023-04-28,2023-05-05,Complete
+MS-0222,PRJ-046,Design Complete,2023-06-25,2023-07-05,Complete
+MS-0223,PRJ-046,Dev Sprint 1,2023-08-22,2023-09-05,Complete
+MS-0224,PRJ-046,UAT,2023-10-18,2023-10-28,Complete
+MS-0225,PRJ-046,Go-Live,2023-11-15,2023-11-28,Complete
+MS-0226,PRJ-047,Design Complete,2023-09-22,2023-10-02,Complete
+MS-0227,PRJ-047,Dev Sprint 1,2023-11-18,2023-12-02,Complete
+MS-0228,PRJ-047,Integration Test,2024-01-15,2024-01-30,Complete
+MS-0229,PRJ-047,Security Review,2024-03-12,,Pending
+MS-0230,PRJ-047,Go-Live,2024-04-20,,Pending
+MS-0231,PRJ-048,Requirements Review,2024-02-02,2024-02-12,Complete
+MS-0232,PRJ-048,Design Complete,2024-03-30,,Pending
+MS-0233,PRJ-048,Dev Sprint 1,2024-05-28,,Pending
+MS-0234,PRJ-048,UAT,2024-07-25,,Pending
+MS-0235,PRJ-048,Go-Live,2024-08-28,,Pending
+MS-0236,PRJ-049,Design Complete,2023-06-10,,On Hold
+MS-0237,PRJ-049,Dev Sprint 1,2023-08-05,,On Hold
+MS-0238,PRJ-049,Integration Test,2023-10-01,2023-10-10,Complete
+MS-0239,PRJ-049,Go-Live,2024-01-08,,On Hold
+MS-0240,PRJ-050,Requirements Review,2023-10-02,2023-10-10,Complete
+MS-0241,PRJ-050,Design Complete,2023-11-28,2023-12-10,Complete
+MS-0242,PRJ-050,Dev Sprint 1,2024-01-25,2024-02-08,Complete
+MS-0243,PRJ-050,UAT,2024-03-22,2024-04-02,Complete
+MS-0244,PRJ-050,Go-Live,2024-05-02,2024-05-15,Complete
+MS-0245,PRJ-051,Design Complete,2024-01-08,2024-01-18,Complete
+MS-0246,PRJ-051,Dev Sprint 1,2024-03-05,2024-03-20,Complete
+MS-0247,PRJ-051,Integration Test,2024-05-02,,Pending
+MS-0248,PRJ-051,UAT,2024-06-28,,Pending
+MS-0249,PRJ-051,Go-Live,2024-08-08,,Pending
+MS-0250,PRJ-052,Requirements Review,2023-04-15,2023-04-22,Complete
+MS-0251,PRJ-052,Design Complete,2023-06-12,2023-06-25,Complete
+MS-0252,PRJ-052,Dev Sprint 1,2023-08-08,2023-08-22,Complete
+MS-0253,PRJ-052,UAT,2023-10-05,,Overdue
+MS-0254,PRJ-053,Requirements Review,2023-08-18,2023-08-25,Complete
+MS-0255,PRJ-053,Design Complete,2023-10-15,2023-10-25,Complete
+MS-0256,PRJ-053,Dev Sprint 1,2023-12-10,2023-12-22,Complete
+MS-0257,PRJ-053,UAT,2024-02-05,2024-02-15,Complete
+MS-0258,PRJ-053,Go-Live,2024-03-18,2024-03-10,Complete
+MS-0259,PRJ-054,Design Complete,2024-01-01,2024-01-12,Complete
+MS-0260,PRJ-054,Dev Sprint 1,2024-03-02,2024-03-18,Complete
+MS-0261,PRJ-054,Integration Test,2024-05-01,,Pending
+MS-0262,PRJ-054,Security Review,2024-06-28,,Pending
+MS-0263,PRJ-054,Go-Live,2024-07-28,,Pending
+MS-0264,PRJ-055,Design Complete,2023-05-22,,On Hold
+MS-0265,PRJ-055,Dev Sprint 1,2023-07-18,,On Hold
+MS-0266,PRJ-055,Integration Test,2023-09-12,,On Hold
+MS-0267,PRJ-055,Security Review,2023-11-08,,On Hold
+MS-0268,PRJ-055,Go-Live,2023-12-18,,On Hold
+MS-0269,PRJ-056,Requirements Review,2023-10-12,2023-10-20,Complete
+MS-0270,PRJ-056,Design Complete,2023-12-08,2023-12-22,Complete
+MS-0271,PRJ-056,Dev Sprint 1,2024-02-05,2024-02-20,Complete
+MS-0272,PRJ-056,Security Review,2024-04-02,,Pending
+MS-0273,PRJ-056,Go-Live,2024-05-12,,Pending
+MS-0274,PRJ-057,Requirements Review,2023-02-25,2023-03-02,Complete
+MS-0275,PRJ-057,Design Complete,2023-04-15,2023-04-22,Complete
+MS-0276,PRJ-057,Dev Sprint 1,2023-06-02,2023-06-12,Complete
+MS-0277,PRJ-057,Go-Live,2023-07-25,2023-08-05,Complete
+MS-0278,PRJ-058,Design Complete,2023-07-02,2023-07-12,Complete
+MS-0279,PRJ-058,Dev Sprint 1,2023-08-28,2023-09-10,Complete
+MS-0280,PRJ-058,Dev Sprint 2,2023-10-25,2023-11-08,Complete
+MS-0281,PRJ-058,Integration Test,2023-12-20,2024-01-05,Complete
+MS-0282,PRJ-058,Go-Live,2024-02-01,,Overdue
+MS-0283,PRJ-059,Requirements Review,2023-11-18,2023-11-25,Complete
+MS-0284,PRJ-059,Design Complete,2024-01-15,2024-01-28,Complete
+MS-0285,PRJ-059,Dev Sprint 1,2024-03-12,2024-03-28,Complete
+MS-0286,PRJ-059,UAT,2024-05-08,,Pending
+MS-0287,PRJ-059,Go-Live,2024-06-15,,Pending
+MS-0288,PRJ-060,Requirements Review,2024-02-25,2024-03-05,Complete
+MS-0289,PRJ-060,Design Complete,2024-04-22,2024-05-05,Complete
+MS-0290,PRJ-060,Dev Sprint 1,2024-06-18,2024-07-02,Complete
+MS-0291,PRJ-060,UAT,2024-08-12,2024-08-25,Complete
+MS-0292,PRJ-060,Go-Live,2024-09-22,2024-10-05,Complete
+MS-0293,PRJ-061,Design Complete,2023-06-12,,On Hold
+MS-0294,PRJ-061,Dev Sprint 1,2023-08-08,,On Hold
+MS-0295,PRJ-061,Integration Test,2023-10-05,2023-10-12,Complete
+MS-0296,PRJ-061,Go-Live,2024-01-10,,On Hold
+MS-0297,PRJ-062,Requirements Review,2023-09-28,2023-10-05,Complete
+MS-0298,PRJ-062,Design Complete,2023-11-25,2023-12-08,Complete
+MS-0299,PRJ-062,Dev Sprint 1,2024-01-22,2024-02-05,Complete
+MS-0300,PRJ-062,Security Review,2024-03-20,,Pending
+MS-0301,PRJ-062,Go-Live,2024-04-25,,Pending
+MS-0302,PRJ-063,Design Complete,2024-01-22,2024-02-02,Complete
+MS-0303,PRJ-063,Dev Sprint 1,2024-03-18,,Pending
+MS-0304,PRJ-063,Integration Test,2024-05-15,,Pending
+MS-0305,PRJ-063,UAT,2024-07-12,,Pending
+MS-0306,PRJ-063,Go-Live,2024-08-22,,Pending
+MS-0307,PRJ-064,Requirements Review,2023-04-01,2023-04-08,Complete
+MS-0308,PRJ-064,Design Complete,2023-05-22,2023-06-02,Complete
+MS-0309,PRJ-064,Dev Sprint 1,2023-07-10,2023-07-25,Complete
+MS-0310,PRJ-064,UAT,2023-08-28,2023-09-10,Complete
+MS-0311,PRJ-064,Security Review,2023-10-15,2023-10-28,Complete
+MS-0312,PRJ-064,Go-Live,2023-10-28,2023-11-08,Complete
+MS-0313,PRJ-065,Design Complete,2023-08-05,2023-08-15,Complete
+MS-0314,PRJ-065,Dev Sprint 1,2023-10-02,2023-10-18,Complete
+MS-0315,PRJ-065,Integration Test,2023-11-28,2023-12-12,Complete
+MS-0316,PRJ-065,Security Review,2024-01-25,,Pending
+MS-0317,PRJ-065,Go-Live,2024-03-05,,Pending
+MS-0318,PRJ-066,Requirements Review,2023-12-15,2023-12-22,Complete
+MS-0319,PRJ-066,Design Complete,2024-02-12,2024-02-25,Complete
+MS-0320,PRJ-066,Dev Sprint 1,2024-04-08,2024-04-22,Complete
+MS-0321,PRJ-066,UAT,2024-06-05,,Pending
+MS-0322,PRJ-066,Go-Live,2024-07-15,,Pending
+MS-0323,PRJ-067,Requirements Review,2023-05-08,2023-05-15,Complete
+MS-0324,PRJ-067,Design Complete,2023-07-05,2023-07-18,Complete
+MS-0325,PRJ-067,Dev Sprint 1,2023-08-28,2023-09-12,Complete
+MS-0326,PRJ-067,UAT,2023-10-22,2023-11-02,Complete
+MS-0327,PRJ-067,Go-Live,2023-11-22,2023-12-02,Complete
+MS-0328,PRJ-068,Design Complete,2023-09-12,,On Hold
+MS-0329,PRJ-068,Dev Sprint 1,2023-11-08,,On Hold
+MS-0330,PRJ-068,Integration Test,2024-01-05,,On Hold
+MS-0331,PRJ-068,Go-Live,2024-04-08,,On Hold
+MS-0332,PRJ-069,Requirements Review,2024-02-08,2024-02-18,Complete
+MS-0333,PRJ-069,Design Complete,2024-04-05,,Pending
+MS-0334,PRJ-069,Dev Sprint 1,2024-06-02,,Pending
+MS-0335,PRJ-069,UAT,2024-07-28,,Pending
+MS-0336,PRJ-069,Go-Live,2024-09-08,,Pending
+MS-0337,PRJ-070,Design Complete,2023-03-18,2023-03-25,Complete
+MS-0338,PRJ-070,Dev Sprint 1,2023-05-12,2023-05-28,Complete
+MS-0339,PRJ-070,Dev Sprint 2,2023-07-08,2023-07-22,Complete
+MS-0340,PRJ-070,UAT,2023-08-15,,Overdue
+MS-0341,PRJ-071,Requirements Review,2023-07-22,2023-07-28,Complete
+MS-0342,PRJ-071,Design Complete,2023-09-18,2023-09-28,Complete
+MS-0343,PRJ-071,Dev Sprint 1,2023-11-15,2023-12-01,Complete
+MS-0344,PRJ-071,UAT,2024-01-12,2024-01-25,Complete
+MS-0345,PRJ-071,Go-Live,2024-02-20,2024-03-02,Complete
+MS-0346,PRJ-072,Design Complete,2023-11-05,2023-11-15,Complete
+MS-0347,PRJ-072,Dev Sprint 1,2024-01-02,2024-01-18,Complete
+MS-0348,PRJ-072,Integration Test,2024-02-28,2024-03-15,Complete
+MS-0349,PRJ-072,Security Review,2024-04-25,,Pending
+MS-0350,PRJ-072,Go-Live,2024-06-02,,Pending
+MS-0351,PRJ-073,Requirements Review,2023-03-28,2023-04-05,Complete
+MS-0352,PRJ-073,Design Complete,2023-05-25,2023-06-08,Complete
+MS-0353,PRJ-073,Dev Sprint 1,2023-07-22,2023-08-05,Complete
+MS-0354,PRJ-073,UAT,2023-09-18,,Overdue
+MS-0355,PRJ-074,Design Complete,2023-08-02,,On Hold
+MS-0356,PRJ-074,Dev Sprint 1,2023-10-01,,On Hold
+MS-0357,PRJ-074,Integration Test,2023-11-28,,On Hold
+MS-0358,PRJ-074,Security Review,2024-01-25,2024-02-02,Complete
+MS-0359,PRJ-074,Go-Live,2024-03-01,,On Hold
+MS-0360,PRJ-075,Requirements Review,2023-12-18,2023-12-25,Complete
+MS-0361,PRJ-075,Design Complete,2024-02-15,2024-02-25,Complete
+MS-0362,PRJ-075,Dev Sprint 1,2024-04-12,2024-04-25,Complete
+MS-0363,PRJ-075,UAT,2024-06-08,2024-06-18,Complete
+MS-0364,PRJ-075,Go-Live,2024-07-20,2024-07-12,Complete
+MS-0365,PRJ-076,Design Complete,2023-05-18,2023-05-28,Complete
+MS-0366,PRJ-076,Dev Sprint 1,2023-07-15,2023-07-30,Complete
+MS-0367,PRJ-076,Dev Sprint 2,2023-09-10,2023-09-25,Complete
+MS-0368,PRJ-076,Integration Test,2023-11-05,,Overdue
+MS-0369,PRJ-076,Go-Live,2023-12-12,,Overdue
+MS-0370,PRJ-077,Requirements Review,2023-10-01,2023-10-08,Complete
+MS-0371,PRJ-077,Design Complete,2023-11-28,2023-12-12,Complete
+MS-0372,PRJ-077,Dev Sprint 1,2024-01-25,2024-02-08,Complete
+MS-0373,PRJ-077,Security Review,2024-03-22,,Pending
+MS-0374,PRJ-077,Go-Live,2024-05-01,,Pending
+MS-0375,PRJ-078,Requirements Review,2024-02-15,2024-02-22,Complete
+MS-0376,PRJ-078,Design Complete,2024-04-12,2024-04-25,Complete
+MS-0377,PRJ-078,Dev Sprint 1,2024-06-08,2024-06-22,Complete
+MS-0378,PRJ-078,UAT,2024-08-05,2024-08-18,Complete
+MS-0379,PRJ-078,Go-Live,2024-09-15,2024-09-28,Complete
+MS-0380,PRJ-079,Design Complete,2023-06-25,2023-07-05,Complete
+MS-0381,PRJ-079,Dev Sprint 1,2023-08-22,2023-09-05,Complete
+MS-0382,PRJ-079,Dev Sprint 2,2023-10-18,2023-11-02,Complete
+MS-0383,PRJ-079,Integration Test,2023-12-15,,Pending
+MS-0384,PRJ-079,Go-Live,2024-01-22,,Pending
+MS-0385,PRJ-080,Requirements Review,2023-11-08,2023-11-15,Complete
+MS-0386,PRJ-080,Design Complete,2024-01-05,2024-01-18,Complete
+MS-0387,PRJ-080,Dev Sprint 1,2024-03-02,2024-03-18,Complete
+MS-0388,PRJ-080,UAT,2024-04-28,,Pending
+MS-0389,PRJ-080,Go-Live,2024-06-08,,Pending
+MS-0390,PRJ-081,Requirements Review,2023-03-08,2023-03-12,Complete
+MS-0391,PRJ-081,Design Complete,2023-04-28,2023-05-05,Complete
+MS-0392,PRJ-081,Dev Sprint 1,2023-06-15,2023-06-28,Complete
+MS-0393,PRJ-081,Go-Live,2023-08-05,2023-08-18,Complete
+MS-0394,PRJ-082,Design Complete,2023-07-12,,On Hold
+MS-0395,PRJ-082,Dev Sprint 1,2023-09-08,,On Hold
+MS-0396,PRJ-082,Integration Test,2023-11-05,,On Hold
+MS-0397,PRJ-082,Security Review,2024-01-01,2024-01-10,Complete
+MS-0398,PRJ-082,Go-Live,2024-02-10,,On Hold
+MS-0399,PRJ-083,Requirements Review,2023-11-25,2023-12-02,Complete
+MS-0400,PRJ-083,Design Complete,2024-01-22,2024-02-05,Complete
+MS-0401,PRJ-083,Dev Sprint 1,2024-03-18,2024-04-02,Complete
+MS-0402,PRJ-083,UAT,2024-05-15,,Pending
+MS-0403,PRJ-083,Go-Live,2024-06-25,,Pending
+MS-0404,PRJ-084,Design Complete,2023-04-02,2023-04-12,Complete
+MS-0405,PRJ-084,Dev Sprint 1,2023-05-28,2023-06-12,Complete
+MS-0406,PRJ-084,Dev Sprint 2,2023-07-25,2023-08-10,Complete
+MS-0407,PRJ-084,UAT,2023-09-18,,Overdue
+MS-0408,PRJ-084,Go-Live,2023-10-20,,Overdue
+MS-0409,PRJ-085,Requirements Review,2023-08-25,2023-09-01,Complete
+MS-0410,PRJ-085,Design Complete,2023-10-22,2023-11-02,Complete
+MS-0411,PRJ-085,Dev Sprint 1,2023-12-18,2024-01-02,Complete
+MS-0412,PRJ-085,UAT,2024-02-15,2024-02-28,Complete
+MS-0413,PRJ-085,Go-Live,2024-03-22,2024-04-02,Complete
+MS-0414,PRJ-086,Design Complete,2024-01-01,2024-01-12,Complete
+MS-0415,PRJ-086,Dev Sprint 1,2024-02-28,2024-03-15,Complete
+MS-0416,PRJ-086,Integration Test,2024-04-28,,Pending
+MS-0417,PRJ-086,UAT,2024-06-25,,Pending
+MS-0418,PRJ-086,Go-Live,2024-08-01,,Pending
+MS-0419,PRJ-087,Requirements Review,2023-05-25,2023-06-02,Complete
+MS-0420,PRJ-087,Design Complete,2023-07-22,2023-08-05,Complete
+MS-0421,PRJ-087,Dev Sprint 1,2023-09-18,2023-10-05,Complete
+MS-0422,PRJ-087,UAT,2023-11-15,,Overdue
+MS-0423,PRJ-087,Go-Live,2023-12-22,,Overdue
+MS-0424,PRJ-088,Design Complete,2023-09-15,,On Hold
+MS-0425,PRJ-088,Dev Sprint 1,2023-11-12,,On Hold
+MS-0426,PRJ-088,Integration Test,2024-01-08,,On Hold
+MS-0427,PRJ-088,Go-Live,2024-04-15,,On Hold
+MS-0428,PRJ-089,Requirements Review,2024-02-02,2024-02-10,Complete
+MS-0429,PRJ-089,Design Complete,2024-03-28,2024-04-08,Complete
+MS-0430,PRJ-089,Dev Sprint 1,2024-05-25,2024-06-08,Complete
+MS-0431,PRJ-089,UAT,2024-07-22,2024-08-02,Complete
+MS-0432,PRJ-089,Go-Live,2024-09-01,2024-09-12,Complete
+MS-0433,PRJ-090,Design Complete,2023-06-18,2023-06-28,Complete
+MS-0434,PRJ-090,Dev Sprint 1,2023-08-15,2023-08-30,Complete
+MS-0435,PRJ-090,Dev Sprint 2,2023-10-10,2023-10-25,Complete
+MS-0436,PRJ-090,Integration Test,2023-12-08,,Pending
+MS-0437,PRJ-090,Go-Live,2024-01-18,,Pending
+MS-0438,PRJ-091,Requirements Review,2023-10-25,2023-11-02,Complete
+MS-0439,PRJ-091,Design Complete,2023-12-22,2024-01-05,Complete
+MS-0440,PRJ-091,Dev Sprint 1,2024-02-18,2024-03-02,Complete
+MS-0441,PRJ-091,Security Review,2024-04-15,,Pending
+MS-0442,PRJ-091,Go-Live,2024-05-25,,Pending
+MS-0443,PRJ-092,Requirements Review,2023-03-02,2023-03-08,Complete
+MS-0444,PRJ-092,Design Complete,2023-04-22,2023-04-30,Complete
+MS-0445,PRJ-092,Dev Sprint 1,2023-06-10,2023-06-22,Complete
+MS-0446,PRJ-092,Go-Live,2023-07-28,2023-08-08,Complete
+MS-0447,PRJ-093,Design Complete,2023-07-18,2023-07-28,Complete
+MS-0448,PRJ-093,Dev Sprint 1,2023-09-12,2023-09-28,Complete
+MS-0449,PRJ-093,Integration Test,2023-11-08,2023-11-22,Complete
+MS-0450,PRJ-093,Security Review,2024-01-05,,Pending
+MS-0451,PRJ-093,Go-Live,2024-02-15,,Pending
+MS-0452,PRJ-094,Requirements Review,2023-12-02,2023-12-10,Complete
+MS-0453,PRJ-094,Design Complete,2024-02-01,2024-02-15,Complete
+MS-0454,PRJ-094,Dev Sprint 1,2024-03-28,2024-04-12,Complete
+MS-0455,PRJ-094,UAT,2024-05-25,,Pending
+MS-0456,PRJ-094,Go-Live,2024-07-02,,Pending
+MS-0457,PRJ-095,Design Complete,2023-04-22,,On Hold
+MS-0458,PRJ-095,Dev Sprint 1,2023-06-18,,On Hold
+MS-0459,PRJ-095,Integration Test,2023-08-15,,On Hold
+MS-0460,PRJ-095,Security Review,2023-10-10,2023-10-18,Complete
+MS-0461,PRJ-095,Go-Live,2023-11-18,,On Hold
+MS-0462,PRJ-096,Requirements Review,2023-09-08,2023-09-15,Complete
+MS-0463,PRJ-096,Design Complete,2023-11-05,2023-11-18,Complete
+MS-0464,PRJ-096,Dev Sprint 1,2024-01-02,2024-01-18,Complete
+MS-0465,PRJ-096,UAT,2024-02-28,2024-03-12,Complete
+MS-0466,PRJ-096,Go-Live,2024-04-05,2024-04-18,Complete
+MS-0467,PRJ-097,Design Complete,2024-01-18,2024-01-28,Complete
+MS-0468,PRJ-097,Dev Sprint 1,2024-03-15,,Pending
+MS-0469,PRJ-097,Integration Test,2024-05-12,,Pending
+MS-0470,PRJ-097,UAT,2024-07-08,,Pending
+MS-0471,PRJ-097,Go-Live,2024-08-20,,Pending
+MS-0472,PRJ-098,Design Complete,2023-06-02,2023-06-12,Complete
+MS-0473,PRJ-098,Dev Sprint 1,2023-07-28,2023-08-12,Complete
+MS-0474,PRJ-098,Dev Sprint 2,2023-09-25,2023-10-10,Complete
+MS-0475,PRJ-098,Integration Test,2023-11-20,,Overdue
+MS-0476,PRJ-098,Go-Live,2024-01-01,,Overdue
+MS-0477,PRJ-099,Requirements Review,2023-10-15,2023-10-22,Complete
+MS-0478,PRJ-099,Design Complete,2023-12-12,2023-12-25,Complete
+MS-0479,PRJ-099,Dev Sprint 1,2024-02-08,2024-02-22,Complete
+MS-0480,PRJ-099,UAT,2024-04-05,2024-04-18,Complete
+MS-0481,PRJ-099,Go-Live,2024-05-15,2024-05-28,Complete
+MS-0482,PRJ-100,Design Complete,2024-02-22,2024-03-05,Complete
+MS-0483,PRJ-100,Dev Sprint 1,2024-04-18,,Pending
+MS-0484,PRJ-100,Integration Test,2024-06-15,,Pending
+MS-0485,PRJ-100,UAT,2024-08-10,,Pending
+MS-0486,PRJ-100,Go-Live,2024-09-20,,Pending
+MS-0487,PRJ-101,Requirements Review,2023-05-05,2023-05-12,Complete
+MS-0488,PRJ-101,Design Complete,2023-07-02,2023-07-15,Complete
+MS-0489,PRJ-101,Dev Sprint 1,2023-08-28,2023-09-12,Complete
+MS-0490,PRJ-101,UAT,2023-10-25,,Overdue
+MS-0491,PRJ-101,Go-Live,2023-11-25,,Overdue
+MS-0492,PRJ-102,Design Complete,2023-09-25,,On Hold
+MS-0493,PRJ-102,Dev Sprint 1,2023-11-22,,On Hold
+MS-0494,PRJ-102,Integration Test,2024-01-18,,On Hold
+MS-0495,PRJ-102,Go-Live,2024-04-22,,On Hold
+MS-0496,PRJ-103,Requirements Review,2024-02-05,2024-02-12,Complete
+MS-0497,PRJ-103,Design Complete,2024-04-01,2024-04-12,Complete
+MS-0498,PRJ-103,Dev Sprint 1,2024-05-28,2024-06-10,Complete
+MS-0499,PRJ-103,UAT,2024-07-25,2024-08-05,Complete
+MS-0500,PRJ-103,Go-Live,2024-09-05,2024-09-15,Complete
+MS-0501,PRJ-104,Design Complete,2023-07-08,2023-07-18,Complete
+MS-0502,PRJ-104,Dev Sprint 1,2023-09-02,2023-09-18,Complete
+MS-0503,PRJ-104,Integration Test,2023-10-28,2023-11-12,Complete
+MS-0504,PRJ-104,Security Review,2023-12-25,,Pending
+MS-0505,PRJ-104,Go-Live,2024-02-05,,Pending
+MS-0506,PRJ-105,Requirements Review,2023-11-28,2023-12-05,Complete
+MS-0507,PRJ-105,Design Complete,2024-01-25,2024-02-08,Complete
+MS-0508,PRJ-105,Dev Sprint 1,2024-03-22,2024-04-05,Complete
+MS-0509,PRJ-105,UAT,2024-05-18,,Pending
+MS-0510,PRJ-105,Go-Live,2024-06-28,,Pending
+MS-0511,PRJ-106,Requirements Review,2023-04-15,2023-04-22,Complete
+MS-0512,PRJ-106,Design Complete,2023-06-12,2023-06-22,Complete
+MS-0513,PRJ-106,Dev Sprint 1,2023-08-08,2023-08-22,Complete
+MS-0514,PRJ-106,UAT,2023-10-02,2023-10-15,Complete
+MS-0515,PRJ-106,Go-Live,2023-10-30,2023-11-10,Complete
+MS-0516,PRJ-107,Design Complete,2023-08-18,2023-08-28,Complete
+MS-0517,PRJ-107,Dev Sprint 1,2023-10-15,2023-10-30,Complete
+MS-0518,PRJ-107,Integration Test,2023-12-10,2023-12-28,Complete
+MS-0519,PRJ-107,Security Review,2024-02-05,,Pending
+MS-0520,PRJ-107,Go-Live,2024-03-15,,Pending
+MS-0521,PRJ-108,Design Complete,2023-12-12,,On Hold
+MS-0522,PRJ-108,Dev Sprint 1,2024-02-08,,On Hold
+MS-0523,PRJ-108,Integration Test,2024-04-05,,On Hold
+MS-0524,PRJ-108,Go-Live,2024-07-10,,On Hold
+MS-0525,PRJ-109,Requirements Review,2023-03-25,2023-04-02,Complete
+MS-0526,PRJ-109,Design Complete,2023-05-22,2023-06-05,Complete
+MS-0527,PRJ-109,Dev Sprint 1,2023-07-18,2023-08-02,Complete
+MS-0528,PRJ-109,UAT,2023-09-15,,Overdue
+MS-0529,PRJ-110,Requirements Review,2023-07-28,2023-08-05,Complete
+MS-0530,PRJ-110,Design Complete,2023-09-25,2023-10-08,Complete
+MS-0531,PRJ-110,Dev Sprint 1,2023-11-22,2023-12-08,Complete
+MS-0532,PRJ-110,UAT,2024-01-18,2024-01-30,Complete
+MS-0533,PRJ-110,Go-Live,2024-02-25,2024-03-08,Complete
+MS-0534,PRJ-111,Design Complete,2023-11-02,2023-11-12,Complete
+MS-0535,PRJ-111,Dev Sprint 1,2024-01-01,2024-01-15,Complete
+MS-0536,PRJ-111,Integration Test,2024-02-28,2024-03-15,Complete
+MS-0537,PRJ-111,Security Review,2024-04-25,,Pending
+MS-0538,PRJ-111,Go-Live,2024-06-01,,Pending
+MS-0539,PRJ-112,Requirements Review,2023-03-18,2023-03-25,Complete
+MS-0540,PRJ-112,Design Complete,2023-05-15,2023-05-28,Complete
+MS-0541,PRJ-112,Dev Sprint 1,2023-07-10,2023-07-25,Complete
+MS-0542,PRJ-112,UAT,2023-08-10,,Overdue
+MS-0543,PRJ-113,Requirements Review,2023-08-12,2023-08-18,Complete
+MS-0544,PRJ-113,Design Complete,2023-10-08,2023-10-18,Complete
+MS-0545,PRJ-113,Dev Sprint 1,2023-12-05,2023-12-18,Complete
+MS-0546,PRJ-113,UAT,2024-02-01,2024-02-12,Complete
+MS-0547,PRJ-113,Go-Live,2024-03-10,2024-02-28,Complete
+MS-0548,PRJ-114,Design Complete,2024-01-01,,On Hold
+MS-0549,PRJ-114,Dev Sprint 1,2024-02-28,,On Hold
+MS-0550,PRJ-114,Integration Test,2024-04-25,2024-05-05,Complete
+MS-0551,PRJ-114,Security Review,2024-06-22,,On Hold
+MS-0552,PRJ-114,Go-Live,2024-07-25,,On Hold
+MS-0553,PRJ-115,Design Complete,2023-05-08,2023-05-18,Complete
+MS-0554,PRJ-115,Dev Sprint 1,2023-07-05,2023-07-20,Complete
+MS-0555,PRJ-115,Dev Sprint 2,2023-08-28,2023-09-12,Complete
+MS-0556,PRJ-115,Integration Test,2023-10-25,,Overdue
+MS-0557,PRJ-115,Go-Live,2023-12-05,,Overdue
+MS-0558,PRJ-116,Requirements Review,2023-09-02,2023-09-10,Complete
+MS-0559,PRJ-116,Design Complete,2023-10-28,2023-11-10,Complete
+MS-0560,PRJ-116,Dev Sprint 1,2023-12-25,2024-01-10,Complete
+MS-0561,PRJ-116,Security Review,2024-02-22,,Pending
+MS-0562,PRJ-116,Go-Live,2024-04-01,,Pending
+MS-0563,PRJ-117,Requirements Review,2024-01-15,2024-01-22,Complete
+MS-0564,PRJ-117,Design Complete,2024-03-12,2024-03-25,Complete
+MS-0565,PRJ-117,Dev Sprint 1,2024-05-08,2024-05-22,Complete
+MS-0566,PRJ-117,UAT,2024-07-02,2024-07-15,Complete
+MS-0567,PRJ-117,Go-Live,2024-08-15,2024-08-28,Complete
+MS-0568,PRJ-118,Design Complete,2023-06-12,2023-06-22,Complete
+MS-0569,PRJ-118,Dev Sprint 1,2023-08-08,2023-08-22,Complete
+MS-0570,PRJ-118,Dev Sprint 2,2023-10-05,2023-10-20,Complete
+MS-0571,PRJ-118,Integration Test,2023-12-01,,Pending
+MS-0572,PRJ-118,Go-Live,2024-01-10,,Pending
+MS-0573,PRJ-119,Requirements Review,2023-10-18,2023-10-25,Complete
+MS-0574,PRJ-119,Design Complete,2023-12-15,2023-12-28,Complete
+MS-0575,PRJ-119,Dev Sprint 1,2024-02-10,2024-02-25,Complete
+MS-0576,PRJ-119,Security Review,2024-04-08,,Pending
+MS-0577,PRJ-119,Go-Live,2024-05-18,,Pending
+MS-0578,PRJ-120,Requirements Review,2024-02-28,2024-03-08,Complete
+MS-0579,PRJ-120,Design Complete,2024-04-25,2024-05-08,Complete
+MS-0580,PRJ-120,Dev Sprint 1,2024-06-22,2024-07-05,Complete
+MS-0581,PRJ-120,UAT,2024-08-18,2024-08-30,Complete
+MS-0582,PRJ-120,Go-Live,2024-09-25,2024-10-08,Complete
+MS-0583,PRJ-121,Design Complete,2023-07-05,,On Hold
+MS-0584,PRJ-121,Dev Sprint 1,2023-09-01,,On Hold
+MS-0585,PRJ-121,Integration Test,2023-10-28,2023-11-05,Complete
+MS-0586,PRJ-121,Go-Live,2024-02-02,,On Hold
+MS-0587,PRJ-122,Requirements Review,2023-11-15,2023-11-22,Complete
+MS-0588,PRJ-122,Design Complete,2024-01-12,2024-01-25,Complete
+MS-0589,PRJ-122,Dev Sprint 1,2024-03-08,2024-03-22,Complete
+MS-0590,PRJ-122,UAT,2024-05-05,,Pending
+MS-0591,PRJ-122,Go-Live,2024-06-15,,Pending
+MS-0592,PRJ-123,Design Complete,2023-03-28,2023-04-08,Complete
+MS-0593,PRJ-123,Dev Sprint 1,2023-05-25,2023-06-08,Complete
+MS-0594,PRJ-123,Dev Sprint 2,2023-07-22,2023-08-05,Complete
+MS-0595,PRJ-123,UAT,2023-09-20,,Overdue
+MS-0596,PRJ-124,Requirements Review,2023-08-22,2023-08-28,Complete
+MS-0597,PRJ-124,Design Complete,2023-10-18,2023-10-30,Complete
+MS-0598,PRJ-124,Dev Sprint 1,2023-12-15,2023-12-28,Complete
+MS-0599,PRJ-124,UAT,2024-02-10,2024-02-22,Complete
+MS-0600,PRJ-124,Go-Live,2024-03-20,2024-03-30,Complete
+MS-0601,PRJ-125,Design Complete,2024-01-05,2024-01-15,Complete
+MS-0602,PRJ-125,Dev Sprint 1,2024-03-02,,Pending
+MS-0603,PRJ-125,Integration Test,2024-04-28,,Pending
+MS-0604,PRJ-125,UAT,2024-06-25,,Pending
+MS-0605,PRJ-125,Go-Live,2024-08-05,,Pending
+MS-0606,PRJ-126,Design Complete,2023-05-28,2023-06-08,Complete
+MS-0607,PRJ-126,Dev Sprint 1,2023-07-25,2023-08-08,Complete
+MS-0608,PRJ-126,Dev Sprint 2,2023-09-22,2023-10-08,Complete
+MS-0609,PRJ-126,Integration Test,2023-11-18,,Overdue
+MS-0610,PRJ-126,Go-Live,2023-12-25,,Overdue
+MS-0611,PRJ-127,Design Complete,2023-10-08,,On Hold
+MS-0612,PRJ-127,Dev Sprint 1,2023-12-05,,On Hold
+MS-0613,PRJ-127,Integration Test,2024-02-01,,On Hold
+MS-0614,PRJ-127,Security Review,2024-03-28,2024-04-05,Complete
+MS-0615,PRJ-127,Go-Live,2024-05-08,,On Hold
+MS-0616,PRJ-128,Requirements Review,2024-02-18,2024-02-25,Complete
+MS-0617,PRJ-128,Design Complete,2024-04-15,2024-04-28,Complete
+MS-0618,PRJ-128,Dev Sprint 1,2024-06-12,2024-06-25,Complete
+MS-0619,PRJ-128,UAT,2024-08-08,2024-08-20,Complete
+MS-0620,PRJ-128,Go-Live,2024-09-18,2024-10-01,Complete
+MS-0621,PRJ-129,Design Complete,2023-06-18,2023-06-28,Complete
+MS-0622,PRJ-129,Dev Sprint 1,2023-08-12,2023-08-28,Complete
+MS-0623,PRJ-129,Dev Sprint 2,2023-10-08,2023-10-22,Complete
+MS-0624,PRJ-129,Integration Test,2023-12-05,,Pending
+MS-0625,PRJ-129,Go-Live,2024-01-15,,Pending
+MS-0626,PRJ-130,Requirements Review,2023-10-28,2023-11-05,Complete
+MS-0627,PRJ-130,Design Complete,2023-12-25,2024-01-08,Complete
+MS-0628,PRJ-130,Dev Sprint 1,2024-02-22,2024-03-08,Complete
+MS-0629,PRJ-130,UAT,2024-04-18,,Pending
+MS-0630,PRJ-130,Go-Live,2024-05-30,,Pending
+MS-0631,PRJ-131,Requirements Review,2023-02-22,2023-02-28,Complete
+MS-0632,PRJ-131,Design Complete,2023-04-12,2023-04-20,Complete
+MS-0633,PRJ-131,Dev Sprint 1,2023-06-02,2023-06-15,Complete
+MS-0634,PRJ-131,Go-Live,2023-07-22,2023-08-02,Complete
+MS-0635,PRJ-132,Design Complete,2023-07-18,2023-07-28,Complete
+MS-0636,PRJ-132,Dev Sprint 1,2023-09-15,2023-09-30,Complete
+MS-0637,PRJ-132,Integration Test,2023-11-10,2023-11-25,Complete
+MS-0638,PRJ-132,Security Review,2024-01-08,,Pending
+MS-0639,PRJ-132,Go-Live,2024-02-18,,Pending
+MS-0640,PRJ-133,Requirements Review,2023-12-05,2023-12-12,Complete
+MS-0641,PRJ-133,Design Complete,2024-02-02,2024-02-15,Complete
+MS-0642,PRJ-133,Dev Sprint 1,2024-03-28,2024-04-12,Complete
+MS-0643,PRJ-133,UAT,2024-05-25,,Pending
+MS-0644,PRJ-133,Go-Live,2024-07-05,,Pending
+MS-0645,PRJ-134,Requirements Review,2023-04-08,2023-04-15,Complete
+MS-0646,PRJ-134,Design Complete,2023-06-05,2023-06-15,Complete
+MS-0647,PRJ-134,Dev Sprint 1,2023-08-01,2023-08-15,Complete
+MS-0648,PRJ-134,UAT,2023-09-25,2023-10-05,Complete
+MS-0649,PRJ-134,Go-Live,2023-10-25,2023-11-05,Complete
+MS-0650,PRJ-135,Design Complete,2023-08-08,,On Hold
+MS-0651,PRJ-135,Dev Sprint 1,2023-10-05,,On Hold
+MS-0652,PRJ-135,Integration Test,2023-12-01,,On Hold
+MS-0653,PRJ-135,Go-Live,2024-03-08,,On Hold
+MS-0654,PRJ-136,Design Complete,2023-12-18,2023-12-28,Complete
+MS-0655,PRJ-136,Dev Sprint 1,2024-02-15,2024-03-01,Complete
+MS-0656,PRJ-136,Integration Test,2024-04-12,2024-04-28,Complete
+MS-0657,PRJ-136,UAT,2024-06-08,,Pending
+MS-0658,PRJ-136,Go-Live,2024-07-18,,Pending
+MS-0659,PRJ-137,Requirements Review,2023-05-02,2023-05-10,Complete
+MS-0660,PRJ-137,Design Complete,2023-06-28,2023-07-10,Complete
+MS-0661,PRJ-137,Dev Sprint 1,2023-08-25,2023-09-08,Complete
+MS-0662,PRJ-137,UAT,2023-10-22,,Overdue
+MS-0663,PRJ-137,Go-Live,2023-11-20,,Overdue
+MS-0664,PRJ-138,Requirements Review,2023-09-15,2023-09-22,Complete
+MS-0665,PRJ-138,Design Complete,2023-11-12,2023-11-25,Complete
+MS-0666,PRJ-138,Dev Sprint 1,2024-01-08,2024-01-22,Complete
+MS-0667,PRJ-138,UAT,2024-03-05,2024-03-18,Complete
+MS-0668,PRJ-138,Go-Live,2024-04-12,2024-04-25,Complete
+MS-0669,PRJ-139,Design Complete,2024-02-08,2024-02-18,Complete
+MS-0670,PRJ-139,Dev Sprint 1,2024-04-05,,Pending
+MS-0671,PRJ-139,Integration Test,2024-06-01,,Pending
+MS-0672,PRJ-139,UAT,2024-07-28,,Pending
+MS-0673,PRJ-139,Go-Live,2024-09-10,,Pending
+MS-0674,PRJ-140,Design Complete,2023-06-22,,On Hold
+MS-0675,PRJ-140,Dev Sprint 1,2023-08-18,,On Hold
+MS-0676,PRJ-140,Integration Test,2023-10-15,2023-10-22,Complete
+MS-0677,PRJ-140,Go-Live,2024-01-20,,On Hold
+MS-0678,PRJ-141,Requirements Review,2023-10-28,2023-11-05,Complete
+MS-0679,PRJ-141,Design Complete,2023-12-25,2024-01-08,Complete
+MS-0680,PRJ-141,Dev Sprint 1,2024-02-20,2024-03-05,Complete
+MS-0681,PRJ-141,Security Review,2024-04-18,,Pending
+MS-0682,PRJ-141,Go-Live,2024-05-28,,Pending
+MS-0683,PRJ-142,Requirements Review,2023-03-05,2023-03-10,Complete
+MS-0684,PRJ-142,Design Complete,2023-04-22,2023-04-30,Complete
+MS-0685,PRJ-142,Dev Sprint 1,2023-06-10,2023-06-22,Complete
+MS-0686,PRJ-142,Go-Live,2023-08-01,2023-08-12,Complete
+MS-0687,PRJ-143,Design Complete,2023-07-15,2023-07-25,Complete
+MS-0688,PRJ-143,Dev Sprint 1,2023-09-10,2023-09-25,Complete
+MS-0689,PRJ-143,Integration Test,2023-11-05,2023-11-20,Complete
+MS-0690,PRJ-143,Security Review,2024-01-02,,Pending
+MS-0691,PRJ-143,Go-Live,2024-02-12,,Pending
+MS-0692,PRJ-144,Requirements Review,2023-11-28,2023-12-05,Complete
+MS-0693,PRJ-144,Design Complete,2024-01-25,2024-02-08,Complete
+MS-0694,PRJ-144,Dev Sprint 1,2024-03-22,2024-04-05,Complete
+MS-0695,PRJ-144,UAT,2024-05-18,,Pending
+MS-0696,PRJ-144,Go-Live,2024-06-30,,Pending
+MS-0697,PRJ-145,Requirements Review,2023-04-18,2023-04-25,Complete
+MS-0698,PRJ-145,Design Complete,2023-06-15,2023-06-25,Complete
+MS-0699,PRJ-145,Dev Sprint 1,2023-08-10,2023-08-25,Complete
+MS-0700,PRJ-145,UAT,2023-10-05,2023-10-18,Complete
+MS-0701,PRJ-145,Go-Live,2023-11-15,2023-11-28,Complete
+MS-0702,PRJ-146,Design Complete,2023-08-28,,On Hold
+MS-0703,PRJ-146,Dev Sprint 1,2023-10-25,,On Hold
+MS-0704,PRJ-146,Integration Test,2023-12-22,,On Hold
+MS-0705,PRJ-146,Security Review,2024-02-18,,On Hold
+MS-0706,PRJ-146,Go-Live,2024-03-28,,On Hold
+MS-0707,PRJ-147,Design Complete,2024-01-08,2024-01-18,Complete
+MS-0708,PRJ-147,Dev Sprint 1,2024-03-05,,Pending
+MS-0709,PRJ-147,Integration Test,2024-05-01,,Pending
+MS-0710,PRJ-147,UAT,2024-06-28,,Pending
+MS-0711,PRJ-147,Go-Live,2024-08-10,,Pending
+MS-0712,PRJ-148,Design Complete,2023-06-05,2023-06-15,Complete
+MS-0713,PRJ-148,Dev Sprint 1,2023-07-28,2023-08-12,Complete
+MS-0714,PRJ-148,Dev Sprint 2,2023-09-22,2023-10-08,Complete
+MS-0715,PRJ-148,Integration Test,2023-11-18,,Overdue
+MS-0716,PRJ-148,Go-Live,2024-01-05,,Overdue
+MS-0717,PRJ-149,Requirements Review,2023-10-22,2023-10-28,Complete
+MS-0718,PRJ-149,Design Complete,2023-12-18,2023-12-30,Complete
+MS-0719,PRJ-149,Dev Sprint 1,2024-02-12,2024-02-25,Complete
+MS-0720,PRJ-149,UAT,2024-04-08,2024-04-20,Complete
+MS-0721,PRJ-149,Go-Live,2024-05-20,2024-06-02,Complete
+MS-0722,PRJ-150,Design Complete,2024-02-15,2024-02-28,Complete
+MS-0723,PRJ-150,Dev Sprint 1,2024-04-12,,Pending
+MS-0724,PRJ-150,Integration Test,2024-06-08,,Pending
+MS-0725,PRJ-150,UAT,2024-08-05,,Pending
+MS-0726,PRJ-150,Go-Live,2024-09-15,,Pending

@@ -1,0 +1,432 @@
+person_name,role,project_id,hours_allocated,hours_actual
+Alex Chen,Developer,PRJ-001,320,288
+Jordan Williams,QA Engineer,PRJ-001,180,198
+Morgan Patel,Project Lead,PRJ-001,240,216
+Taylor Kim,Designer,PRJ-002,280,252
+Casey Rodriguez,Developer,PRJ-002,350,385
+Riley Nguyen,Analyst,PRJ-002,200,180
+Quinn Foster,Security Engineer,PRJ-003,300,270
+Avery Mitchell,Developer,PRJ-003,400,440
+Blake Clark,Product Owner,PRJ-003,150,135
+Cameron Barnes,Project Lead,PRJ-004,200,180
+Dakota Sullivan,Developer,PRJ-004,280,252
+Emerson Hayes,QA Engineer,PRJ-004,160,144
+Finley Torres,Designer,PRJ-005,220,66
+Harper Reed,Developer,PRJ-005,300,45
+Jamie Cooper,Analyst,PRJ-006,250,275
+Kendall Bell,Developer,PRJ-006,380,418
+Logan Murphy,Security Engineer,PRJ-006,200,220
+Parker Price,Project Lead,PRJ-007,240,228
+Reese Ward,Developer,PRJ-007,320,304
+Sawyer Chen,QA Engineer,PRJ-007,180,171
+Devon Williams,Designer,PRJ-008,260,234
+Ellis Patel,Developer,PRJ-008,420,378
+Greer Kim,Product Owner,PRJ-008,160,144
+Hayden Rodriguez,Project Lead,PRJ-009,280,308
+Jules Nguyen,Developer,PRJ-009,350,385
+Kai Foster,Analyst,PRJ-009,200,220
+Lane Mitchell,Security Engineer,PRJ-010,180,27
+Micah Clark,Developer,PRJ-010,300,45
+Alex Chen,Project Lead,PRJ-011,260,247
+Jordan Williams,Developer,PRJ-011,340,323
+Taylor Kim,Designer,PRJ-011,200,190
+Casey Rodriguez,QA Engineer,PRJ-012,220,198
+Riley Nguyen,Developer,PRJ-012,380,342
+Quinn Foster,Product Owner,PRJ-012,150,135
+Avery Mitchell,Project Lead,PRJ-013,240,264
+Blake Clark,Developer,PRJ-013,320,352
+Cameron Barnes,Analyst,PRJ-013,180,198
+Dakota Sullivan,Designer,PRJ-014,260,247
+Emerson Hayes,Developer,PRJ-014,400,380
+Finley Torres,Security Engineer,PRJ-014,200,190
+Harper Reed,Project Lead,PRJ-015,280,252
+Jamie Cooper,Developer,PRJ-015,350,315
+Kendall Bell,QA Engineer,PRJ-015,180,162
+Logan Murphy,Product Owner,PRJ-016,160,24
+Parker Price,Developer,PRJ-016,300,45
+Reese Ward,Designer,PRJ-017,240,216
+Sawyer Chen,Developer,PRJ-017,380,342
+Devon Williams,Analyst,PRJ-017,200,180
+Ellis Patel,Project Lead,PRJ-018,260,273
+Greer Kim,Developer,PRJ-018,320,336
+Hayden Rodriguez,QA Engineer,PRJ-018,180,189
+Jules Nguyen,Designer,PRJ-019,220,198
+Kai Foster,Developer,PRJ-019,350,315
+Lane Mitchell,Security Engineer,PRJ-019,200,180
+Micah Clark,Project Lead,PRJ-020,280,252
+Alex Chen,Developer,PRJ-020,420,378
+Jordan Williams,Product Owner,PRJ-020,160,144
+Morgan Patel,Analyst,PRJ-021,200,190
+Taylor Kim,Developer,PRJ-021,340,323
+Casey Rodriguez,Project Lead,PRJ-021,240,228
+Riley Nguyen,Designer,PRJ-022,220,198
+Quinn Foster,Developer,PRJ-022,380,342
+Avery Mitchell,QA Engineer,PRJ-022,180,162
+Blake Clark,Security Engineer,PRJ-023,200,30
+Cameron Barnes,Developer,PRJ-023,300,45
+Dakota Sullivan,Product Owner,PRJ-024,160,144
+Emerson Hayes,Developer,PRJ-024,380,342
+Finley Torres,Project Lead,PRJ-024,240,216
+Harper Reed,Analyst,PRJ-025,200,190
+Jamie Cooper,Developer,PRJ-025,320,304
+Kendall Bell,Designer,PRJ-025,180,171
+Logan Murphy,Developer,PRJ-026,350,315
+Parker Price,QA Engineer,PRJ-026,200,180
+Reese Ward,Security Engineer,PRJ-026,220,198
+Sawyer Chen,Project Lead,PRJ-027,260,234
+Devon Williams,Developer,PRJ-027,400,360
+Ellis Patel,Product Owner,PRJ-027,150,135
+Greer Kim,Designer,PRJ-028,220,209
+Hayden Rodriguez,Developer,PRJ-028,340,323
+Jules Nguyen,QA Engineer,PRJ-028,180,171
+Kai Foster,Project Lead,PRJ-029,240,36
+Lane Mitchell,Developer,PRJ-029,350,52
+Micah Clark,Analyst,PRJ-029,200,30
+Alex Chen,Developer,PRJ-030,380,342
+Jordan Williams,Designer,PRJ-030,220,198
+Morgan Patel,Security Engineer,PRJ-030,200,180
+Taylor Kim,Project Lead,PRJ-031,260,247
+Casey Rodriguez,Developer,PRJ-031,400,380
+Riley Nguyen,QA Engineer,PRJ-031,180,171
+Quinn Foster,Product Owner,PRJ-032,160,152
+Avery Mitchell,Developer,PRJ-032,380,361
+Blake Clark,Project Lead,PRJ-032,240,228
+Cameron Barnes,Designer,PRJ-033,220,198
+Dakota Sullivan,Developer,PRJ-033,420,378
+Emerson Hayes,Analyst,PRJ-033,200,180
+Finley Torres,Developer,PRJ-034,320,352
+Harper Reed,QA Engineer,PRJ-034,180,198
+Jamie Cooper,Security Engineer,PRJ-034,200,220
+Kendall Bell,Project Lead,PRJ-035,240,36
+Logan Murphy,Developer,PRJ-035,350,52
+Parker Price,Product Owner,PRJ-036,160,152
+Reese Ward,Developer,PRJ-036,380,361
+Sawyer Chen,Designer,PRJ-036,200,190
+Devon Williams,Developer,PRJ-037,350,385
+Ellis Patel,QA Engineer,PRJ-037,200,220
+Greer Kim,Project Lead,PRJ-037,240,264
+Hayden Rodriguez,Analyst,PRJ-038,200,180
+Jules Nguyen,Developer,PRJ-038,380,342
+Kai Foster,Security Engineer,PRJ-038,220,198
+Lane Mitchell,Product Owner,PRJ-039,160,152
+Micah Clark,Developer,PRJ-039,400,380
+Alex Chen,Designer,PRJ-039,180,171
+Jordan Williams,Project Lead,PRJ-040,260,286
+Morgan Patel,Developer,PRJ-040,350,385
+Taylor Kim,QA Engineer,PRJ-040,180,198
+Casey Rodriguez,Developer,PRJ-041,320,288
+Riley Nguyen,Analyst,PRJ-041,200,180
+Quinn Foster,Project Lead,PRJ-041,240,216
+Avery Mitchell,Designer,PRJ-042,220,33
+Blake Clark,Developer,PRJ-042,380,57
+Cameron Barnes,Security Engineer,PRJ-042,200,30
+Dakota Sullivan,Developer,PRJ-043,280,266
+Emerson Hayes,Product Owner,PRJ-043,150,142
+Finley Torres,QA Engineer,PRJ-043,180,171
+Harper Reed,Developer,PRJ-044,400,360
+Jamie Cooper,Project Lead,PRJ-044,260,234
+Kendall Bell,Analyst,PRJ-044,200,180
+Logan Murphy,Designer,PRJ-045,220,198
+Parker Price,Developer,PRJ-045,380,342
+Reese Ward,Developer,PRJ-046,320,304
+Sawyer Chen,QA Engineer,PRJ-046,180,171
+Devon Williams,Product Owner,PRJ-046,150,142
+Ellis Patel,Security Engineer,PRJ-047,200,180
+Greer Kim,Developer,PRJ-047,350,315
+Hayden Rodriguez,Project Lead,PRJ-047,240,216
+Jules Nguyen,Developer,PRJ-048,420,378
+Kai Foster,Designer,PRJ-048,200,180
+Lane Mitchell,Analyst,PRJ-048,180,162
+Micah Clark,Developer,PRJ-049,300,45
+Alex Chen,QA Engineer,PRJ-049,180,27
+Jordan Williams,Product Owner,PRJ-050,160,152
+Morgan Patel,Developer,PRJ-050,380,361
+Taylor Kim,Project Lead,PRJ-050,240,228
+Casey Rodriguez,Security Engineer,PRJ-051,200,180
+Riley Nguyen,Developer,PRJ-051,350,315
+Quinn Foster,Designer,PRJ-051,220,198
+Avery Mitchell,Analyst,PRJ-052,200,220
+Blake Clark,Developer,PRJ-052,380,418
+Cameron Barnes,QA Engineer,PRJ-052,180,198
+Dakota Sullivan,Project Lead,PRJ-053,260,247
+Emerson Hayes,Developer,PRJ-053,340,323
+Finley Torres,Product Owner,PRJ-053,150,142
+Harper Reed,Developer,PRJ-054,400,360
+Jamie Cooper,Designer,PRJ-054,220,198
+Kendall Bell,Security Engineer,PRJ-054,200,180
+Logan Murphy,Developer,PRJ-055,300,45
+Parker Price,Analyst,PRJ-055,180,27
+Reese Ward,Project Lead,PRJ-056,260,234
+Sawyer Chen,Developer,PRJ-056,380,342
+Devon Williams,QA Engineer,PRJ-056,180,162
+Ellis Patel,Developer,PRJ-057,280,266
+Greer Kim,Product Owner,PRJ-057,150,142
+Hayden Rodriguez,Designer,PRJ-058,220,198
+Jules Nguyen,Developer,PRJ-058,380,342
+Kai Foster,Project Lead,PRJ-058,240,216
+Lane Mitchell,Analyst,PRJ-059,200,180
+Micah Clark,Developer,PRJ-059,350,315
+Alex Chen,Security Engineer,PRJ-059,200,180
+Jordan Williams,Developer,PRJ-060,400,380
+Morgan Patel,QA Engineer,PRJ-060,180,171
+Taylor Kim,Product Owner,PRJ-060,160,152
+Casey Rodriguez,Project Lead,PRJ-061,240,36
+Riley Nguyen,Developer,PRJ-061,350,52
+Quinn Foster,Analyst,PRJ-062,200,180
+Avery Mitchell,Developer,PRJ-062,380,342
+Blake Clark,Designer,PRJ-062,220,198
+Cameron Barnes,Developer,PRJ-063,420,378
+Dakota Sullivan,Security Engineer,PRJ-063,200,180
+Emerson Hayes,Project Lead,PRJ-063,260,234
+Finley Torres,Developer,PRJ-064,340,323
+Harper Reed,QA Engineer,PRJ-064,180,171
+Jamie Cooper,Product Owner,PRJ-064,150,142
+Kendall Bell,Developer,PRJ-065,380,342
+Logan Murphy,Analyst,PRJ-065,200,180
+Parker Price,Designer,PRJ-066,220,198
+Reese Ward,Developer,PRJ-066,400,360
+Sawyer Chen,Project Lead,PRJ-066,260,234
+Devon Williams,Security Engineer,PRJ-067,200,190
+Ellis Patel,Developer,PRJ-067,350,332
+Greer Kim,QA Engineer,PRJ-067,180,171
+Hayden Rodriguez,Developer,PRJ-068,300,45
+Jules Nguyen,Product Owner,PRJ-068,160,24
+Kai Foster,Developer,PRJ-069,420,378
+Lane Mitchell,Project Lead,PRJ-069,260,234
+Micah Clark,Designer,PRJ-069,200,180
+Alex Chen,Analyst,PRJ-070,200,220
+Jordan Williams,Developer,PRJ-070,350,385
+Morgan Patel,Developer,PRJ-071,380,361
+Taylor Kim,QA Engineer,PRJ-071,180,171
+Casey Rodriguez,Security Engineer,PRJ-071,200,190
+Riley Nguyen,Project Lead,PRJ-072,260,234
+Quinn Foster,Developer,PRJ-072,380,342
+Avery Mitchell,Product Owner,PRJ-072,150,135
+Blake Clark,Developer,PRJ-073,350,385
+Cameron Barnes,Designer,PRJ-073,220,242
+Dakota Sullivan,Analyst,PRJ-073,200,220
+Emerson Hayes,Developer,PRJ-074,300,45
+Finley Torres,Project Lead,PRJ-074,240,36
+Harper Reed,Security Engineer,PRJ-075,200,190
+Jamie Cooper,Developer,PRJ-075,380,361
+Kendall Bell,QA Engineer,PRJ-075,180,171
+Logan Murphy,Product Owner,PRJ-076,160,176
+Parker Price,Developer,PRJ-076,350,385
+Reese Ward,Analyst,PRJ-076,200,220
+Sawyer Chen,Designer,PRJ-077,220,198
+Devon Williams,Developer,PRJ-077,400,360
+Ellis Patel,Project Lead,PRJ-077,260,234
+Greer Kim,Developer,PRJ-078,380,361
+Hayden Rodriguez,Security Engineer,PRJ-078,200,190
+Jules Nguyen,QA Engineer,PRJ-078,180,171
+Kai Foster,Product Owner,PRJ-079,150,135
+Lane Mitchell,Developer,PRJ-079,380,342
+Micah Clark,Project Lead,PRJ-079,260,234
+Alex Chen,Developer,PRJ-080,350,315
+Jordan Williams,Analyst,PRJ-080,200,180
+Morgan Patel,Designer,PRJ-080,220,198
+Taylor Kim,Developer,PRJ-081,280,266
+Casey Rodriguez,QA Engineer,PRJ-081,180,171
+Riley Nguyen,Product Owner,PRJ-081,150,142
+Quinn Foster,Developer,PRJ-082,300,45
+Avery Mitchell,Project Lead,PRJ-082,240,36
+Blake Clark,Security Engineer,PRJ-083,200,180
+Cameron Barnes,Developer,PRJ-083,380,342
+Dakota Sullivan,Designer,PRJ-083,220,198
+Emerson Hayes,Developer,PRJ-084,350,385
+Finley Torres,Analyst,PRJ-084,200,220
+Harper Reed,Project Lead,PRJ-084,240,264
+Jamie Cooper,QA Engineer,PRJ-085,180,171
+Kendall Bell,Developer,PRJ-085,380,361
+Logan Murphy,Designer,PRJ-085,220,209
+Parker Price,Security Engineer,PRJ-086,200,180
+Reese Ward,Developer,PRJ-086,420,378
+Sawyer Chen,Product Owner,PRJ-086,150,135
+Devon Williams,Developer,PRJ-087,350,385
+Ellis Patel,Project Lead,PRJ-087,260,286
+Greer Kim,Analyst,PRJ-087,200,220
+Hayden Rodriguez,Designer,PRJ-088,220,33
+Jules Nguyen,Developer,PRJ-088,380,57
+Kai Foster,QA Engineer,PRJ-088,180,27
+Lane Mitchell,Developer,PRJ-089,400,380
+Micah Clark,Security Engineer,PRJ-089,200,190
+Alex Chen,Product Owner,PRJ-089,160,152
+Jordan Williams,Project Lead,PRJ-090,260,234
+Morgan Patel,Developer,PRJ-090,380,342
+Taylor Kim,Analyst,PRJ-090,200,180
+Casey Rodriguez,Developer,PRJ-091,350,315
+Riley Nguyen,Designer,PRJ-091,220,198
+Quinn Foster,QA Engineer,PRJ-091,180,162
+Avery Mitchell,Product Owner,PRJ-092,150,142
+Blake Clark,Developer,PRJ-092,280,266
+Cameron Barnes,Project Lead,PRJ-092,240,228
+Dakota Sullivan,Security Engineer,PRJ-093,200,180
+Emerson Hayes,Developer,PRJ-093,380,342
+Finley Torres,Developer,PRJ-093,350,315
+Harper Reed,Analyst,PRJ-094,200,180
+Jamie Cooper,Developer,PRJ-094,420,378
+Kendall Bell,Project Lead,PRJ-094,260,234
+Logan Murphy,QA Engineer,PRJ-095,180,27
+Parker Price,Developer,PRJ-095,350,52
+Reese Ward,Product Owner,PRJ-096,160,152
+Sawyer Chen,Developer,PRJ-096,380,361
+Devon Williams,Designer,PRJ-096,200,190
+Ellis Patel,Developer,PRJ-097,420,378
+Greer Kim,Security Engineer,PRJ-097,200,180
+Hayden Rodriguez,Project Lead,PRJ-097,260,234
+Jules Nguyen,Analyst,PRJ-098,200,220
+Kai Foster,Developer,PRJ-098,350,385
+Lane Mitchell,QA Engineer,PRJ-098,180,198
+Micah Clark,Product Owner,PRJ-099,160,152
+Alex Chen,Developer,PRJ-099,380,361
+Jordan Williams,Designer,PRJ-099,220,209
+Morgan Patel,Project Lead,PRJ-100,280,252
+Taylor Kim,Developer,PRJ-100,400,360
+Casey Rodriguez,Analyst,PRJ-100,200,180
+Riley Nguyen,Security Engineer,PRJ-101,200,220
+Quinn Foster,Developer,PRJ-101,350,385
+Avery Mitchell,QA Engineer,PRJ-101,180,198
+Blake Clark,Product Owner,PRJ-102,160,24
+Cameron Barnes,Developer,PRJ-102,300,45
+Dakota Sullivan,Project Lead,PRJ-103,260,247
+Emerson Hayes,Developer,PRJ-103,380,361
+Finley Torres,Designer,PRJ-103,200,190
+Harper Reed,Developer,PRJ-104,350,315
+Jamie Cooper,Analyst,PRJ-104,200,180
+Kendall Bell,Security Engineer,PRJ-104,200,180
+Logan Murphy,Project Lead,PRJ-105,260,234
+Parker Price,Developer,PRJ-105,380,342
+Reese Ward,QA Engineer,PRJ-105,180,162
+Sawyer Chen,Product Owner,PRJ-106,150,142
+Devon Williams,Developer,PRJ-106,340,323
+Ellis Patel,Designer,PRJ-106,200,190
+Greer Kim,Developer,PRJ-107,380,342
+Hayden Rodriguez,Analyst,PRJ-107,200,180
+Jules Nguyen,Project Lead,PRJ-107,240,216
+Kai Foster,Security Engineer,PRJ-108,200,30
+Lane Mitchell,Developer,PRJ-108,350,52
+Micah Clark,QA Engineer,PRJ-108,180,27
+Alex Chen,Developer,PRJ-109,320,352
+Jordan Williams,Product Owner,PRJ-109,160,176
+Morgan Patel,Project Lead,PRJ-110,260,247
+Taylor Kim,Developer,PRJ-110,380,361
+Casey Rodriguez,Designer,PRJ-110,200,190
+Riley Nguyen,Developer,PRJ-111,350,315
+Quinn Foster,Analyst,PRJ-111,200,180
+Avery Mitchell,Security Engineer,PRJ-111,200,180
+Blake Clark,QA Engineer,PRJ-112,180,198
+Cameron Barnes,Developer,PRJ-112,350,385
+Dakota Sullivan,Product Owner,PRJ-112,160,176
+Emerson Hayes,Project Lead,PRJ-113,260,247
+Finley Torres,Developer,PRJ-113,380,361
+Harper Reed,Designer,PRJ-113,200,190
+Jamie Cooper,Developer,PRJ-114,300,45
+Kendall Bell,Analyst,PRJ-114,200,30
+Logan Murphy,Security Engineer,PRJ-114,200,30
+Parker Price,Project Lead,PRJ-115,260,286
+Reese Ward,Developer,PRJ-115,380,418
+Sawyer Chen,QA Engineer,PRJ-115,180,198
+Devon Williams,Product Owner,PRJ-116,150,135
+Ellis Patel,Developer,PRJ-116,380,342
+Greer Kim,Designer,PRJ-116,200,180
+Hayden Rodriguez,Developer,PRJ-117,400,380
+Jules Nguyen,Security Engineer,PRJ-117,200,190
+Kai Foster,Project Lead,PRJ-117,260,247
+Lane Mitchell,Analyst,PRJ-118,200,180
+Micah Clark,Developer,PRJ-118,380,342
+Alex Chen,QA Engineer,PRJ-118,180,162
+Jordan Williams,Developer,PRJ-119,350,315
+Morgan Patel,Product Owner,PRJ-119,160,144
+Taylor Kim,Project Lead,PRJ-119,240,216
+Casey Rodriguez,Designer,PRJ-120,200,190
+Riley Nguyen,Developer,PRJ-120,400,380
+Quinn Foster,Developer,PRJ-120,380,361
+Avery Mitchell,Project Lead,PRJ-121,240,36
+Blake Clark,Developer,PRJ-121,350,52
+Cameron Barnes,Analyst,PRJ-121,200,30
+Dakota Sullivan,QA Engineer,PRJ-122,180,162
+Emerson Hayes,Developer,PRJ-122,380,342
+Finley Torres,Security Engineer,PRJ-122,200,180
+Harper Reed,Developer,PRJ-123,350,385
+Jamie Cooper,Product Owner,PRJ-123,160,176
+Kendall Bell,Project Lead,PRJ-123,240,264
+Logan Murphy,Developer,PRJ-124,380,361
+Parker Price,Designer,PRJ-124,220,209
+Reese Ward,QA Engineer,PRJ-124,180,171
+Sawyer Chen,Analyst,PRJ-125,200,180
+Devon Williams,Developer,PRJ-125,420,378
+Ellis Patel,Security Engineer,PRJ-125,200,180
+Greer Kim,Product Owner,PRJ-126,160,176
+Hayden Rodriguez,Developer,PRJ-126,350,385
+Jules Nguyen,Project Lead,PRJ-126,240,264
+Kai Foster,Developer,PRJ-127,300,45
+Lane Mitchell,Designer,PRJ-127,220,33
+Micah Clark,Security Engineer,PRJ-127,200,30
+Alex Chen,Project Lead,PRJ-128,260,247
+Jordan Williams,Developer,PRJ-128,400,380
+Morgan Patel,QA Engineer,PRJ-128,180,171
+Taylor Kim,Developer,PRJ-129,350,315
+Casey Rodriguez,Analyst,PRJ-129,200,180
+Riley Nguyen,Product Owner,PRJ-129,160,144
+Quinn Foster,Developer,PRJ-130,380,342
+Avery Mitchell,Designer,PRJ-130,220,198
+Blake Clark,Project Lead,PRJ-130,240,216
+Cameron Barnes,Security Engineer,PRJ-131,200,190
+Dakota Sullivan,Developer,PRJ-131,280,266
+Emerson Hayes,QA Engineer,PRJ-131,180,171
+Finley Torres,Analyst,PRJ-132,200,180
+Harper Reed,Developer,PRJ-132,380,342
+Jamie Cooper,Project Lead,PRJ-132,260,234
+Kendall Bell,Developer,PRJ-133,420,378
+Logan Murphy,Product Owner,PRJ-133,160,144
+Parker Price,Designer,PRJ-133,220,198
+Reese Ward,Security Engineer,PRJ-134,200,190
+Sawyer Chen,Developer,PRJ-134,340,323
+Devon Williams,QA Engineer,PRJ-134,180,171
+Ellis Patel,Developer,PRJ-135,300,45
+Greer Kim,Project Lead,PRJ-135,240,36
+Hayden Rodriguez,Analyst,PRJ-136,200,180
+Jules Nguyen,Developer,PRJ-136,400,360
+Kai Foster,Designer,PRJ-136,220,198
+Lane Mitchell,Product Owner,PRJ-137,160,176
+Micah Clark,Developer,PRJ-137,350,385
+Alex Chen,QA Engineer,PRJ-137,180,198
+Jordan Williams,Project Lead,PRJ-138,260,247
+Morgan Patel,Developer,PRJ-138,380,361
+Taylor Kim,Security Engineer,PRJ-138,200,190
+Casey Rodriguez,Developer,PRJ-139,420,378
+Riley Nguyen,Analyst,PRJ-139,200,180
+Quinn Foster,Product Owner,PRJ-139,160,144
+Avery Mitchell,Designer,PRJ-140,220,33
+Blake Clark,Developer,PRJ-140,350,52
+Cameron Barnes,QA Engineer,PRJ-140,180,27
+Dakota Sullivan,Developer,PRJ-141,380,342
+Emerson Hayes,Project Lead,PRJ-141,260,234
+Finley Torres,Security Engineer,PRJ-141,200,180
+Harper Reed,Product Owner,PRJ-142,150,142
+Jamie Cooper,Developer,PRJ-142,280,266
+Kendall Bell,Designer,PRJ-142,180,171
+Logan Murphy,Developer,PRJ-143,380,342
+Parker Price,QA Engineer,PRJ-143,180,162
+Reese Ward,Analyst,PRJ-143,200,180
+Sawyer Chen,Security Engineer,PRJ-144,200,180
+Devon Williams,Developer,PRJ-144,400,360
+Ellis Patel,Product Owner,PRJ-144,160,144
+Greer Kim,Project Lead,PRJ-145,240,228
+Hayden Rodriguez,Developer,PRJ-145,380,361
+Jules Nguyen,Designer,PRJ-145,200,190
+Kai Foster,Developer,PRJ-146,300,45
+Lane Mitchell,Analyst,PRJ-146,200,30
+Micah Clark,QA Engineer,PRJ-146,180,27
+Alex Chen,Security Engineer,PRJ-147,200,180
+Jordan Williams,Developer,PRJ-147,420,378
+Morgan Patel,Project Lead,PRJ-147,260,234
+Taylor Kim,Developer,PRJ-148,350,385
+Casey Rodriguez,Product Owner,PRJ-148,160,176
+Riley Nguyen,Designer,PRJ-148,220,242
+Quinn Foster,QA Engineer,PRJ-149,180,171
+Avery Mitchell,Developer,PRJ-149,380,361
+Blake Clark,Project Lead,PRJ-149,240,228
+Cameron Barnes,Developer,PRJ-150,400,360
+Dakota Sullivan,Analyst,PRJ-150,200,180
+Emerson Hayes,Security Engineer,PRJ-150,200,180
